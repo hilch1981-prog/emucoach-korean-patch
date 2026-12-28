@@ -1,0 +1,9 @@
+*.dpapi
+*.pfx
+*.key
+*.pem
+*.zip
+*.log
+*.bak
+*.tmp
+.env
